@@ -45,6 +45,10 @@ Me dedico a todo lo de informática: **desarrollo de software a medida, redes, s
 omarchy plugin add https://github.com/thealejandro/omarchy-island.git --enable
 ```
 
+### Windows
+
+- [**Island para Windows**](https://thealejandro.dev/island): la misma isla como app nativa para Windows 10 y 11, con música y letra, temporizador de enfoque y avisos de volumen, notificaciones, Bluetooth y batería. Un exe de cerca de 1 MB, sin administrador. [Descargar](https://github.com/thealejandro/island/releases?q=windows-v&expanded=true) · [código](https://github.com/thealejandro/island/tree/main/desktop).
+
 ### En XACode
 
 | Producto | Qué es | Estado |
